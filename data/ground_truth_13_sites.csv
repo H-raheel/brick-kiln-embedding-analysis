@@ -1,0 +1,100 @@
+site_id,year,label,evidence_status,imagery_date,imagery_source,notes
+baba,2017,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+baba,2018,0,user_reported,,,Reported historical observation; annual state may vary within year.
+baba,2019,2,user_reported,,,Reported historical observation; annual state may vary within year.
+baba,2020,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+baba,2021,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+baba,2022,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+baba,2023,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+baba,2024,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+baba,2025,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+mahadev,2017,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mahadev,2018,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mahadev,2019,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mahadev,2020,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mahadev,2021,0,user_reported,,,Reported historical observation; annual state may vary within year.
+mahadev,2022,-1,unverified,,,Historical state unresolved.
+mahadev,2023,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+mahadev,2024,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+mahadev,2025,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+shiv,2017,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+shiv,2018,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+shiv,2019,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+shiv,2020,0,user_reported,,,Reported historical observation; annual state may vary within year.
+shiv,2021,2,user_reported,,,Reported historical observation; annual state may vary within year.
+shiv,2022,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+shiv,2023,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+shiv,2024,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+shiv,2025,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+opn,2017,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+opn,2018,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+opn,2019,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+opn,2020,0,user_reported,,,Reported historical observation; annual state may vary within year.
+opn,2021,2,user_reported,,,Reported historical observation; annual state may vary within year.
+opn,2022,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+opn,2023,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+opn,2024,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+opn,2025,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+rana,2017,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2018,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2019,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2020,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2021,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2022,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2023,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2024,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+rana,2025,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2017,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2018,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2019,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2020,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2021,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2022,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2023,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2024,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+om,2025,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2017,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2018,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2019,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2020,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2021,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2022,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2023,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2024,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+vinayak,2025,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2017,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2018,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2019,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2020,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2021,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2022,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2023,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2024,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+tiger,2025,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2017,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2018,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2019,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2020,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2021,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2022,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2023,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2024,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+ntr,2025,1,inferred_continuity,,,User reports existence before 2017 and today; continuous presence assumed.
+mainpuri,2017,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mainpuri,2018,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mainpuri,2019,0,inferred_absence,,,Assumes no earlier kiln or demolition before observed absence.
+mainpuri,2020,0,prior_observation,,,Reported historical observation; annual state may vary within year.
+mainpuri,2021,2,prior_observation,,,Reported historical observation; annual state may vary within year.
+mainpuri,2022,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+mainpuri,2023,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+mainpuri,2024,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+mainpuri,2025,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+amroha,2017,-1,unverified,,,Historical state unresolved.
+amroha,2018,-1,unverified,,,Historical state unresolved.
+amroha,2019,-1,unverified,,,Historical state unresolved.
+amroha,2020,-1,unverified,,,Historical state unresolved.
+amroha,2021,1,prior_observation,,,Reported historical observation; annual state may vary within year.
+amroha,2022,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+amroha,2023,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+amroha,2024,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
+amroha,2025,1,provisional_presence,,,Assumed completion and continuous presence; verify completion year and later imagery before evaluation.
